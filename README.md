@@ -7,8 +7,8 @@ Preset Magician Reborn creates NKS presets (Komplete Kontrol, Maschine) from the
 **Status: early work.** The code in this repository is still the original PresetMagician 0.9.x (Windows, .NET Framework 4.7.2, WPF, VST2 only). The plan:
 
 - Windows and macOS (Linux is not targeted: Komplete Kontrol and Maschine do not run there);
-- .NET 8 with an Avalonia interface, and an out-of-process plugin host in C++ (VST2, VST3, AU);
-- preset readers as extensions that anyone can write outside the application, in .NET or Lua.
+- a full rewrite in C++ with JUCE 8, each plugin loaded in its own child process (VST2, VST3, AU);
+- preset readers as Lua extensions that anyone can write outside the application.
 
 ## Building the original code
 
@@ -32,8 +32,8 @@ Preset Magician Reborn crée des presets NKS (Komplete Kontrol, Maschine) à par
 **État : début du travail.** Le code de ce dépôt est encore celui de PresetMagician 0.9.x (Windows, .NET Framework 4.7.2, WPF, VST2 seulement). Ce qui est prévu :
 
 - Windows et macOS (pas Linux : Komplete Kontrol et Maschine n'y fonctionnent pas) ;
-- .NET 8 avec une interface Avalonia, et un hôte de plugins en C++ dans un processus séparé (VST2, VST3, AU) ;
-- des lecteurs de presets en extensions que chacun peut écrire hors de l'application, en .NET ou en Lua.
+- une réécriture complète en C++ avec JUCE 8, chaque plugin chargé dans son propre processus enfant (VST2, VST3, AU) ;
+- des lecteurs de presets en extensions Lua que chacun peut écrire hors de l'application.
 
 ## Licence
 

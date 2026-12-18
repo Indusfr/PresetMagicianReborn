@@ -8,9 +8,9 @@ Preset Magician Reborn is free software: you can redistribute it and/or modify i
 
 "The Program" means Preset Magician Reborn, as distributed by its copyright holders under the AGPLv3 with this exception.
 
-"Extension SDK" means the public programming interface of the Program intended for extensions, made of the assemblies, packages, header files and documented script interfaces that the copyright holders publish for that purpose and mark as part of the Extension SDK (such as the PresetMagicianReborn.Sdk package and its IPresetSource interface, and the Lua scripting interface for preset readers).
+"Extension SDK" means the public programming interface of the Program intended for extensions: the documented Lua scripting interface for preset readers, its definition files and its documentation, as published by the copyright holders for that purpose and marked as part of the Extension SDK.
 
-"Extension" means a work that communicates with the Program only through the Extension SDK, that is loaded by the Program at run time from a separate file (such as a .NET assembly or a Lua script), and that contains no part of the Program other than the Extension SDK itself.
+"Extension" means a work that communicates with the Program only through the Extension SDK, that is loaded by the Program at run time from separate script files (Lua scripts and their data files), and that contains no part of the Program other than the Extension SDK itself.
 
 2. Additional permission
 
@@ -24,6 +24,6 @@ The Extension SDK itself remains covered by the AGPLv3 with this exception. Conv
 
 3. Scope
 
-This exception applies only to the code whose copyright is held by the copyright holders of the Program, and to contributions accepted into the Program under the same terms. It does not change the licence of third-party components that the Program includes or uses (for example JUCE, the VST3 SDK, or code originally published under the MIT licence by Felicia Hummel), which remain under their own licences.
+This exception applies only to the code whose copyright is held by the copyright holders of the Program, and to contributions accepted into the Program under the same terms. It does not change the licence of third-party components that the Program includes or uses (for example JUCE, Lua, the VST3 SDK, or code originally published under the MIT licence by Felicia Hummel), which remain under their own licences.
 
 If you modify the Program, you may extend this exception to your version, but you are not obliged to do so. If you do not wish to do so, delete this exception statement from your version.
